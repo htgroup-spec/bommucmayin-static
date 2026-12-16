@@ -154,7 +154,7 @@ Performance Max — quảng cáo mới hiện trong Maps. Phần này đụng t�
 
 ## 6. Những gì đã làm xong trong ngày 03/10/2026
 
-- Số điện thoại chính đổi sang **0986 704 260**, giữ 0703 525 478 làm số bổ sung.
+- Số điện thoại chính đổi sang **0986 704 260**.
 - Ghim bản đồ kéo về đúng vị trí cửa hàng (chủ shop tự kéo, đã lưu).
 - Web đồng bộ: logo mới, favicon, ảnh chia sẻ, bảng màu xanh theo logo.
 

@@ -7,9 +7,9 @@
   "hotline": "0986 704 260",
   "hotlineRaw": "0986704260",
   "hotlineTel": "+84986704260",
-  "_note_hotline": "03/10/2026: Chủ shop đổi số chính sang 0986 704 260 (hotline + Zalo). Số 0703 525 478 vẫn nhận máy nên liệt kê thêm ở trang Liên hệ và trong schema, đặt ngay dưới số chính và KHÔNG gắn nhãn \"số cũ\" — với khách thì cả hai đều gọi được, gắn nhãn chỉ làm số đó trông như đã bỏ.",
-  "hotlineOld": "0703 525 478",
-  "hotlineOldTel": "+84703525478",
+  "_note_hotline": "16/12/2026: chỉ dùng một số 0986 704 260 (hotline + Zalo). Đã bỏ số phụ theo yêu cầu chủ shop, không thêm lại.",
+  "hotlineOld": "",
+  "hotlineOldTel": "",
   "_note_address": "14/11/2026: Chủ shop chốt ghi PHƯỜNG CHÁNH HƯNG cho khớp Hồ sơ Google 'Mực in HT' (trước đó 02/10 ghi xã Bình Hưng). Ghim Maps đặt đúng tại tiệm nên lấy phường theo Maps làm chuẩn. Không đổi lại nếu chủ shop không yêu cầu. Từ 01/07/2025 TP.HCM bỏ cấp quận/huyện nên địa chỉ chỉ ghi: số nhà, đường, xã/phường, thành phố. Tên quận cũ VẪN giữ trong nội dung bài vì khách tìm kiếm theo tên cũ.",
   "address": {
     "street": "5/19 Phạm Hùng",

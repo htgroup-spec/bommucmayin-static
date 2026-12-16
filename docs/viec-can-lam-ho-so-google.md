@@ -12,7 +12,7 @@
 ## Bối cảnh — đã xong và chưa xong
 
 Đã xong ngày 03/10/2026:
-- Số chính **0986 704 260**, số bổ sung 0703 525 478.
+- Số chính **0986 704 260**.
 - Ghim bản đồ đã kéo về đúng cửa hàng và đã lưu.
 - Mô tả doanh nghiệp đã có, giờ mở cửa đã có, website `bommucmayin.net` đã có.
 
